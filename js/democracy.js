@@ -88,7 +88,7 @@ const DEMOCRACY_PILLARS = {
     ],
     takeaway: "Leadership in Indian democracy is grounded in moral accountability, service to the last person, and unwavering constitutional fidelity."
   },
-  {
+   judiciary:{
     id: "judiciary",
     title: "The Judiciary",
     hindi: "स्वतंत्र न्यायपालिका",
@@ -120,7 +120,7 @@ const DEMOCRACY_PILLARS = {
     ],
     takeaway: "An independent judiciary ensures that no majority can override fundamental human rights, keeping our democracy tethered to the rule of law."
   },
-  {
+   protests:{
     id: "protests",
     title: "Protests & Dissent",
     hindi: "जन आंदोलन व सत्याग्रह",
@@ -152,7 +152,7 @@ const DEMOCRACY_PILLARS = {
     ],
     takeaway: "In a democracy, voting occurs once in five years, but civic vigilance, questioning, and peaceful protest keep democracy accountable every single day."
   },
-  {
+   movements:{
     id: "movements",
     title: "Famous Movements",
     hindi: "युगांतरकारी जन अभियान",
